@@ -1,0 +1,42 @@
+.video-body{
+   background-color: #fbfbfb;
+    width: 1419px;
+    height: 1050px;
+    float: left;
+    margin-left: 94px;
+}
+.thumbnile{
+    margin-top: 67px;
+}
+
+.thumbnile-image{
+    width: 335px;
+    cursor: pointer;
+}
+.channel-logo{
+    width: 58px;
+    height: 77px;
+    cursor: pointer;
+}
+.video-title{
+    color: #000000;
+    margin-left: 57px;
+    font-size: 14px;
+    margin-top: -84px;
+    font-family: sans-serif;
+}
+.channel-name-and-views{
+    margin-left: 57px;
+    font-size: 12px;
+    font-family: sans-serif;
+    margin-top: -6px;
+    cursor: pointer;
+}
+
+/* video grid */
+
+.video-body{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-auto-rows: 350px;
+}
