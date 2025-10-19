@@ -1,5 +1,5 @@
 .video-body{
-   background-color: #fbfbfb;
+   background-color: #fff;
     width: 1419px;
     height: 1050px;
     float: left;
@@ -17,6 +17,10 @@
     width: 58px;
     height: 77px;
     cursor: pointer;
+}
+.logo-image{
+    border-radius: 50px;
+    width: 45px;
 }
 .video-title{
     color: #000000;
